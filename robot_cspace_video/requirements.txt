@@ -1,0 +1,7 @@
+numpy
+scipy
+pycairo
+pypinyin
+jieba
+ai-edge-litert
+tensorflow-cpu   # only used once by prepare_assets.py to edit the TTS graph
